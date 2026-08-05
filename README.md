@@ -1,4 +1,4 @@
-# Sales Analysis, SQL and Power BI
+# Sales Analysis with SQL and Power BI
 
 I built this project on the AdventureWorks Sales dataset, cleaning the data with T-SQL and turning it into a full Power BI dashboard, going from raw backup files all the way to a finished, interactive report.
 
