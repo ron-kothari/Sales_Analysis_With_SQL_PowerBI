@@ -29,7 +29,9 @@ Before touching any data, I read through a sample business request along with a 
 <img width="900" height="520" alt="Sales dashboard preview 2" src="https://github.com/user-attachments/assets/10031307-6f90-4721-ac95-5689d64c3e41" />
 <img width="900" height="520" alt="Sales dashboard preview 3" src="https://github.com/user-attachments/assets/7cf4cfd9-78fc-4df3-ae53-31d5ae102834" />
 
-[Download the Power BI file](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pbix) to explore it interactively, or [view the PDF](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pdf) for a quick look at the dashboard.
+[Download the Power BI file](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pbix) to explore it interactively, or 
+
+[view the PDF](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pdf) for a quick look at the dashboard.
 
 ## Building the Dashboard in Power BI
 
