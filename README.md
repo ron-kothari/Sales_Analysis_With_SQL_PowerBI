@@ -11,6 +11,8 @@ I built this project on the AdventureWorks Sales dataset, cleaning the data with
 
 ## Business Request and User Stories
 
+[See the Business Request and User Stories file](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Example%20Business%20Request.docx) 
+
 Before touching any data, I read through a sample business request along with a demand overview and a set of filled out user stories, so I understood exactly what problem this analysis needed to solve.
 
 ## Cleaning the Data with T-SQL
