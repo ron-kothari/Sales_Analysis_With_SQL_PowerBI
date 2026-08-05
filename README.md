@@ -1,6 +1,6 @@
 # Sales Analysis with SQL and Power BI
 
-## About this Project / What I did
+## About this Project and What I did?
 
 Cleaned and analyzed the AdventureWorks Sales dataset using T-SQL, then built a fully interactive Power BI dashboard covering sales, budget, and customer performance. Turned raw backup data into a report ready for real business decisions.
 
