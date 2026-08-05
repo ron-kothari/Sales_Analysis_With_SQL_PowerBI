@@ -12,7 +12,21 @@
 ### Clean the Data using T-SQL
 - Understand the difference between FACT tables & Dimension tables.
 - Identify which tables in the data are of interest with the help of the Business Request form.
-- Choose which columns are of interest to export by preparing and transforming these columns in SQL using concepts such as: renaming columns, combining columns, commenting in SQL script, formatting of SQL statements, WHERE clause, ORDER BY, LEFT JOIN, CASE() function and ISNULL() function. 
+- Choose which columns are of interest to export by preparing and transforming these columns in SQL using concepts such as: renaming columns, combining columns, commenting in SQL script, formatting of SQL statements, WHERE clause, ORDER BY, LEFT JOIN, CASE() function and ISNULL() function.
+
+### Dashboard
+
+<img width="1011" height="595" alt="image" src="https://github.com/user-attachments/assets/9480ccf6-7bab-424b-b27b-38bb8c29b38c" />
+
+<img width="1017" height="598" alt="image" src="https://github.com/user-attachments/assets/10031307-6f90-4721-ac95-5689d64c3e41" />
+
+<img width="1018" height="598" alt="image" src="https://github.com/user-attachments/assets/7cf4cfd9-78fc-4df3-ae53-31d5ae102834" />
+
+
+
+
+- [Download the file](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pbix) and open in Power BI Desktop for interactive viewing.
+- [See the dashboard in a PDF](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pdf) of the Dashboard in pdf.
 
 ### Create Dashboard in Power BI
 - Load Data
@@ -32,6 +46,4 @@
 - Customer Details
 - Pivot Table
 
-### Dashboard
-- [Download the file](https://github.com/AsifRashid01/SalesAnalysis_SQL_PowerBI/blob/main/Sales%20Report.pbix) and open in Power BI Desktop for interactive viewing.
-- [See a screenshot](https://github.com/AsifRashid01/SalesAnalysis_SQL_PowerBI/blob/main/Sales%20Report.pdf) of the Dashboard in pdf.
+
