@@ -1,4 +1,4 @@
-# SalesAnalysis_SQL_PowerBI
+# Sales Analysis With SQL PowerBI
 
 ### Setup
 - This project requires SQL Server (SQL Express), Power BI Desktop
