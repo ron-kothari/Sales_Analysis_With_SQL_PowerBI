@@ -43,3 +43,21 @@ Before touching any data, I read through a sample business request along with a 
 - Built out a measure table, pie chart, line chart, bar charts, and a map graph
 - Added top 10 rankings and a gradient color scale on the bar chart
 - Included a customer details section and a pivot table
+
+## Tools Used
+
+- SQL Server (SQL Express) for data storage and querying
+- T-SQL for cleaning and transforming data
+- Power BI Desktop for data modeling and dashboard design
+- Power Query for shaping and preparing tables
+- DAX for calculated measures and KPIs
+
+## Skills Learned
+
+- Writing T-SQL queries with WHERE clauses, ORDER BY, LEFT JOIN, CASE statements, and ISNULL functions
+- Understanding the difference between fact tables and dimension tables
+- Reading a business request and translating it into a data analysis plan
+- Building a data model with proper table relationships
+- Creating calculated measures and KPIs with DAX
+- Designing an interactive dashboard using slicers, custom visuals, and multiple chart types
+- Presenting data findings in a way that is clear for business stakeholders
