@@ -1,49 +1,39 @@
-# Sales Analysis With SQL PowerBI
+# Sales Analysis, SQL and Power BI
 
-### Setup
-- This project requires SQL Server (SQL Express), Power BI Desktop
-- We will work with backup Data Warehouse (DW) data and Lightweight (LT) data. Obtain data and restore following instructions from [here.](https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15&tabs=ssms)
-- Compare DW and LT data to understand the difference between structured and unstructured data. We will primarily be working with Data Warehouse data.
-- Update Data Warehouse data using [sql script.](https://github.com/techtalkcorner/SampleDemoFiles/blob/master/Database/AdventureWorks/Update_AdventureWorksDW_Data.sql)
+I built this project on the AdventureWorks Sales dataset, cleaning the data with T-SQL and turning it into a full Power BI dashboard, going from raw backup files all the way to a finished, interactive report.
 
-### Business Request & User Stories
-- Read the sample business request, demand overview & filled-out user stories to understand the problem we are trying to solve with Data Analysis and what we consider as a solution.
+## Setup
 
-### Clean the Data using T-SQL
-- Understand the difference between FACT tables & Dimension tables.
-- Identify which tables in the data are of interest with the help of the Business Request form.
-- Choose which columns are of interest to export by preparing and transforming these columns in SQL using concepts such as: renaming columns, combining columns, commenting in SQL script, formatting of SQL statements, WHERE clause, ORDER BY, LEFT JOIN, CASE() function and ISNULL() function.
+- Requires SQL Server (SQL Express) and Power BI Desktop
+- Uses two versions of the AdventureWorks data, Data Warehouse (DW) and Lightweight (LT). Restore instructions are available [here](https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15&tabs=ssms)
+- Compared DW and LT data to understand the difference between structured and unstructured data. This project works primarily with the Data Warehouse version
+- Updated the Data Warehouse data using [this SQL script](https://github.com/techtalkcorner/SampleDemoFiles/blob/master/Database/AdventureWorks/Update_AdventureWorksDW_Data.sql)
 
-### Dashboard
+## Business Request and User Stories
 
-<img width="1011" height="595" alt="image" src="https://github.com/user-attachments/assets/9480ccf6-7bab-424b-b27b-38bb8c29b38c" />
+Before touching any data, I read through a sample business request along with a demand overview and a set of filled out user stories, so I understood exactly what problem this analysis needed to solve.
 
-<img width="1017" height="598" alt="image" src="https://github.com/user-attachments/assets/10031307-6f90-4721-ac95-5689d64c3e41" />
+## Cleaning the Data with T-SQL
 
-<img width="1018" height="598" alt="image" src="https://github.com/user-attachments/assets/7cf4cfd9-78fc-4df3-ae53-31d5ae102834" />
+- Learned the difference between fact tables and dimension tables
+- Used the business request to identify which tables actually mattered for this analysis
+- Prepared and transformed the relevant columns in SQL, using renamed columns, combined columns, commented scripts, clean formatting, WHERE clauses, ORDER BY, LEFT JOIN, CASE statements, and ISNULL functions
 
+## Dashboard
 
+<img width="900" height="520" alt="Sales dashboard preview 1" src="https://github.com/user-attachments/assets/9480ccf6-7bab-424b-b27b-38bb8c29b38c" />
+<img width="900" height="520" alt="Sales dashboard preview 2" src="https://github.com/user-attachments/assets/10031307-6f90-4721-ac95-5689d64c3e41" />
+<img width="900" height="520" alt="Sales dashboard preview 3" src="https://github.com/user-attachments/assets/7cf4cfd9-78fc-4df3-ae53-31d5ae102834" />
 
+[Download the Power BI file](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pbix) to explore it interactively, or [view the PDF](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pdf) for a quick look at the dashboard.
 
-- [Download the file](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pbix) and open in Power BI Desktop for interactive viewing.
-- [See the dashboard in a PDF](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Sales%20Report.pdf) of the Dashboard in pdf.
+## Building the Dashboard in Power BI
 
-### Create Dashboard in Power BI
-- Load Data
-- Organize & Prepare Tables
-- Connect Tables for Data Model
-- Import Fact_Budget
-- Calculation Measures
-- Dashboard Design
-- Import Custom Visual
-- Measure Table
-- Pie Chart
-- Line Chart
-- Bar Charts
-- Map Graph
-- Top 10 Graphs
-- Gradient Bar Chart Color
-- Customer Details
-- Pivot Table
-
-
+- Loaded and organized the data tables
+- Connected tables to build out the data model
+- Imported the Fact_Budget table
+- Wrote calculated measures for the KPIs
+- Designed the dashboard layout, including a custom visual import
+- Built out a measure table, pie chart, line chart, bar charts, and a map graph
+- Added top 10 rankings and a gradient color scale on the bar chart
+- Included a customer details section and a pivot table
