@@ -1,17 +1,19 @@
 # Sales Analysis with SQL and Power BI
 
-I built this project on the AdventureWorks Sales dataset, cleaning the data with T-SQL and turning it into a full Power BI dashboard, going from raw backup files all the way to a finished, interactive report.
+## About this Project / What I did
+
+Cleaned and analyzed the AdventureWorks Sales dataset using T-SQL, then built a fully interactive Power BI dashboard covering sales, budget, and customer performance. Turned raw backup data into a report ready for real business decisions.
 
 ## Setup
 
-- Requires SQL Server (SQL Express) and Power BI Desktop
-- Uses two versions of the AdventureWorks data, Data Warehouse (DW) and Lightweight (LT). Restore instructions are available [here](https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15&tabs=ssms)
-- Compared DW and LT data to understand the difference between structured and unstructured data. This project works primarily with the Data Warehouse version
+- Required SQL Server (SQL Express) and Power BI Desktop
+- Used two versions of the AdventureWorks data, Data Warehouse (DW) and Lightweight (LT). Restore instructions are available [here](https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15&tabs=ssms)
+- Compared DW and LT data to understand the difference between structured and unstructured data. This project worked primarily with the Data Warehouse version
 - Updated the Data Warehouse data using [this SQL script](https://github.com/techtalkcorner/SampleDemoFiles/blob/master/Database/AdventureWorks/Update_AdventureWorksDW_Data.sql)
 
 ## Business Request and User Stories
 
-[See the Business Request and User Stories file](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Example%20Business%20Request.docx) 
+[See the Business Request and User Stories file](https://github.com/ron-kothari/Sales_Analysis_With_SQL_PowerBI/blob/main/Example%20Business%20Request.docx)
 
 Before touching any data, I read through a sample business request along with a demand overview and a set of filled out user stories, so I understood exactly what problem this analysis needed to solve.
 
